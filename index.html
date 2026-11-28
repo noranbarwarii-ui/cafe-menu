@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6efe5">
+  <title>Coffee | Cafe Menu</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f5eee4;
+      color: #38291f;
+      font-family: 'DM Sans', sans-serif;
+      padding: 45px 18px;
+    }
+
+    .menu {
+      max-width: 850px;
+      margin: auto;
+      background: #fffdf9;
+      border-radius: 24px;
+      padding: 45px 55px;
+      box-shadow: 0 15px 50px rgba(75, 48, 29, 0.10);
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 30px;
+      border-bottom: 1px solid #eadfd2;
+    }
+
+    .logo {
+      font-size: 38px;
+      margin-bottom: 8px;
+    }
+
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      color: #68452f;
+      letter-spacing: 3px;
+    }
+
+    .subtitle {
+      margin-top: 10px;
+      color: #9b806b;
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .welcome {
+      text-align: center;
+      margin: 28px 0 35px;
+      color: #826d5b;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .section {
+      margin-bottom: 35px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 25px;
+      color: #68452f;
+      margin-bottom: 19px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #eadfd2;
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 19px;
+    }
+
+    .item img {
+      width: 76px;
+      height: 76px;
+      object-fit: cover;
+      border-radius: 14px;
+      background: #eee3d7;
+      flex-shrink: 0;
+    }
+
+    .item-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .item-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #463225;
+      margin-bottom: 5px;
+    }
+
+    .description {
+      font-size: 12px;
+      color: #988575;
+      line-height: 1.5;
+    }
+
+    .price {
+      font-size: 14px;
+      font-weight: 700;
+      color: #9a6946;
+      white-space: nowrap;
+    }
+
+    .currency {
+      font-size: 10px;
+      font-weight: 500;
+      color: #a38e7c;
+    }
+
+    .footer {
+      border-top: 1px solid #eadfd2;
+      padding-top: 25px;
+      text-align: center;
+      color: #927b68;
+    }
+
+    .footer h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      color: #68452f;
+      margin-bottom: 8px;
+    }
+
+    .footer p {
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .social {
+      margin-top: 15px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      color: #9a6946;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 15px 10px;
+      }
+
+      .menu {
+        padding: 30px 20px;
+        border-radius: 18px;
+      }
+
+      .brand {
+        font-size: 38px;
+      }
+
+      .item {
+        gap: 11px;
+      }
+
+      .item img {
+        width: 65px;
+        height: 65px;
+      }
+
+      .item-name {
+        font-size: 13px;
+      }
+
+      .description {
+        font-size: 11px;
+      }
+
+      .price {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="menu">
+
+    <header>
+      <div class="logo">☕</div>
+      <h1 class="brand">COFFEE</h1>
+      <p class="subtitle">Coffee • Comfort • Moments</p>
+    </header>
+
+    <div class="welcome">
+      Welcome to Coffee!<br>
+      Enjoy freshly brewed coffee and delicious treats,
+      made with love in every cup.
+    </div>
+
+    <!-- HOT COFFEE -->
+    <section class="section">
+      <h2 class="section-title">☕ Hot Coffee</h2>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=200" alt="Espresso">
+        <div class="item-info">
+          <h3 class="item-name">Espresso</h3>
+          <p class="description">Rich, bold coffee with a smooth finish.</p>
+        </div>
+        <div class="price">3,500 <span class="currency">IQD</span></div>
+      </div>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=200" alt="Cappuccino">
+        <div class="item-info">
+          <h3 class="item-name">Cappuccino</h3>
+          <p class="description">Espresso topped with silky steamed milk foam.</p>
+        </div>
+        <div class="price">5,000 <span class="currency">IQD</span></div>
+      </div>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=200" alt="Latte">
+        <div class="item-info">
+          <h3 class="item-name">Cafe Latte</h3>
+          <p class="description">Smooth espresso blended with creamy milk.</p>
+        </div>
+        <div class="price">5,000 <span class="currency">IQD</span></div>
+      </div>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=200" alt="Americano">
+        <div class="item-info">
+          <h3 class="item-name">Americano</h3>
+          <p class="description">Classic espresso diluted with hot water.</p>
+        </div>
+        <div class="price">4,000 <span class="currency">IQD</span></div>
+      </div>
+    </section>
+
+    <!-- COLD DRINKS -->
+    <section class="section">
+      <h2 class="section-title">🧊 Cold Drinks</h2>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=200" alt="Iced Coffee">
+        <div class="item-info">
+          <h3 class="item-name">Iced Coffee</h3>
+          <p class="description">Chilled coffee served over refreshing ice.</p>
+        </div>
+        <div class="price">5,000 <span class="currency">IQD</span></div>
+      </div>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=200" alt="Iced Latte">
+        <div class="item-info">
+          <h3 class="item-name">Iced Latte</h3>
+          <p class="description">Espresso, cold milk and plenty of ice.</p>
+        </div>
+        <div class="price">5,500 <span class="currency">IQD</span></div>
+      </div>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=200" alt="Fresh Lemonade">
+        <div class="item-info">
+          <h3 class="item-name">Fresh Lemonade</h3>
+          <p class="description">Freshly squeezed lemons with a hint of sweetness.</p>
+        </div>
+        <div class="price">4,000 <span class="currency">IQD</span></div>
+      </div>
+    </section>
+
+    <!-- DESSERTS -->
+    <section class="section">
+      <h2 class="section-title">🍰 Desserts</h2>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200" alt="Chocolate Cake">
+        <div class="item-info">
+          <h3 class="item-name">Chocolate Cake</h3>
+          <p class="description">Rich chocolate cake with creamy frosting.</p>
+        </div>
+        <div class="price">6,000 <span class="currency">IQD</span></div>
+      </div>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=200" alt="Cheesecake">
+        <div class="item-info">
+          <h3 class="item-name">Classic Cheesecake</h3>
+          <p class="description">Creamy cheesecake with a buttery biscuit base.</p>
+        </div>
+        <div class="price">6,500 <span class="currency">IQD</span></div>
+      </div>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=200" alt="Croissant">
+        <div class="item-info">
+          <h3 class="item-name">Butter Croissant</h3>
+          <p class="description">Fresh, flaky and golden buttery pastry.</p>
+        </div>
+        <div class="price">3,500 <span class="currency">IQD</span></div>
+      </div>
+    </section>
+
+    <!-- EXTRAS -->
+    <section class="section">
+      <h2 class="section-title">✨ Extras</h2>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=200" alt="Hot Chocolate">
+        <div class="item-info">
+          <h3 class="item-name">Hot Chocolate</h3>
+          <p class="description">Warm chocolate topped with creamy foam.</p>
+        </div>
+        <div class="price">5,000 <span class="currency">IQD</span></div>
+      </div>
+
+      <div class="item">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=200" alt="Tea">
+        <div class="item-info">
+          <h3 class="item-name">Classic Tea</h3>
+          <p class="description">Freshly brewed aromatic tea.</p>
+        </div>
+        <div class="price">2,500 <span class="currency">IQD</span></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <h3>Thank You for Visiting!</h3>
+      <p>
+        Good coffee, good company, great memories.<br>
+        We look forward to seeing you again.
+      </p>
+      <div class="social">MADE WITH LOVE ♥</div>
+    </footer>
+
+  </main>
+
+</body>
+</html>
+
+
